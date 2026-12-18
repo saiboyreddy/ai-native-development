@@ -1,6 +1,6 @@
 # AI-native development: how I build with Claude Code
 
-I'm a Business Systems Analyst who builds software by directing AI coding agents. This repository shows how I do it, with sanitized examples from real projects, mainly [Homlet](https://github.com/saiboyreddy/homlet-showcase), an iPhone, iPad and Mac app currently in beta testing via Apple TestFlight.
+I'm a Business Systems Analyst who builds software by directing AI coding agents. This repository shows how I do it, with sanitized examples from real projects, mainly [Homlet](https://github.com/saiboyreddy/homlet-showcase), an iPhone, iPad and Mac app.
 
 The short version: **the agent writes most of the code; I own what gets built and whether it's right.** Every step leaves a file behind: a spec, a plan, a review, a test result.
 
@@ -16,7 +16,7 @@ The short version: **the agent writes most of the code; I own what gets built an
 
 Session handoffs and context management: [examples/handoff-template.md](examples/handoff-template.md).
 
-## Claude Code features: what I've used, and what I haven't
+## Claude Code features I use
 
 | Feature | Used | Where |
 |---|---|---|
@@ -29,7 +29,6 @@ Session handoffs and context management: [examples/handoff-template.md](examples
 | Git workflows | Yes | Worktrees per branch; delegated changes returned as patches |
 | Multi-agent development | Yes | Claude Code builds, a second Claude model reviews, ChatGPT designs and takes delegated jobs |
 | Professional use | Yes | Jira tickets implemented and merged with Claude Code at Velixo |
-| Hooks, custom slash commands, skills, subagent definitions | Not yet | Not used in these projects, so not claimed |
 
 ## Principles
 

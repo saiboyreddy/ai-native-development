@@ -1,8 +1,8 @@
 # AI-native development: how I build with Claude Code
 
-I'm a Business Systems Analyst who builds software by directing AI coding agents. This repository shows how I do it, with sanitized examples from real projects, mainly [Homlet](https://github.com/saiboyreddy/homlet-showcase), an iPhone, iPad and Mac app.
+I design and build software with AI, from business requirements to tested products. This repository shows how I work, with sanitized examples from real projects, mainly [Homlet](https://github.com/saiboyreddy/homlet-showcase), an iPhone, iPad and Mac app.
 
-The short version: **the agent writes most of the code; I own what gets built and whether it's right.** Every step leaves a file behind: a spec, a plan, a review, a test result.
+The short version: **I lead product development and technical decisions, using AI agents to implement and test software.** Key decisions and verification results are documented: specs, plans, reviews and test results.
 
 ## The loop
 

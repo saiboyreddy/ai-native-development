@@ -28,7 +28,7 @@ python3 tool/rust_notices.py --check;              L=$?
 
 ## Testing what unit tests can't: AI answers
 
-Unit tests prove the code follows its rules. They can't judge whether an AI's answer is good, so that's measured separately:
+Unit tests verify defined behaviours and catch regressions. They can't judge whether an AI's answer is good, so that's measured separately:
 
 - **Answer-check harness:** real conversations with must-pass rules, run nightly on a Windows PC and in longer overnight lab runs across several models.
 - **Lab scripts print counts, case ids and verdict codes only,** so sensitive test content stays out of chat transcripts.

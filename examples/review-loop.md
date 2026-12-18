@@ -7,7 +7,7 @@
 5. **Close the loop.** The decision and the numbers go back to the reviewer in the next round, rather than quietly overriding it.
 6. **Regression test** for every confirmed bug.
 
-## A real example (Homlet, December 2026)
+## A real example (Homlet)
 
 **Finding.** The reviewer flagged that combining a short follow-up with the previous message could remove an emergency help card. It proposed that the follow-up's own reading should decide on its own.
 

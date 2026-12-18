@@ -1,6 +1,6 @@
 # The gate: one command, one verdict
 
-Every change passes `check.sh`. It writes everything to `check.log`, which the agent reads to fix problems, and ends with a single line. Condensed output from Homlet's 13 Dec 2026 run:
+Every change passes `check.sh`. It writes everything to `check.log`, which the agent reads to fix problems, and ends with a single line. Condensed output from a real Homlet run:
 
 ```
 == analyze                                   No issues found!
